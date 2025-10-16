@@ -1,0 +1,23 @@
+leaders:
+  - name: Gastón Julián Carmona
+    email: gaston.carmona@owasp.org
+    github: CarmonaGaston
+  - name: Matias Nicolas Gonzalez
+    email: matias.gonzalez@owasp.org
+location:
+  country: Argentina
+  country_code: AR
+  region: Buenos Aires
+  city: Bahía Blanca
+  latitude: -38.7176522
+  longitude: -62.2654871
+name: OWASP Bahia Blanca
+repositories:
+  - name: www-chapter-bahia-blanca
+    url: https://github.com/OWASP/www-chapter-bahia-blanca
+    description: OWASP Foundation Web Repository
+tags:
+  - Argentina
+  - custom-tag-1
+  - custom-tag-2
+website: https://owasp.org/www-chapter-bahia-blanca
